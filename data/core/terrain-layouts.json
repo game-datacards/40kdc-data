@@ -815,7 +815,8 @@
               "index": 23
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "area-large-2",
@@ -844,7 +845,8 @@
               "index": 23
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "corner-ruin-balanced-right-3",
@@ -900,8 +902,8 @@
         "piece_type": "area",
         "template": "area-medium",
         "position": {
-          "x": 10.9698,
-          "y": 12.9585
+          "x": 11,
+          "y": 13
         },
         "rotation_degrees": 90,
         "keystones": [
@@ -944,6 +946,20 @@
             "ref": {
               "kind": "vertex",
               "index": 0
+            }
+          },
+          {
+            "edge": "right",
+            "ref": {
+              "kind": "vertex",
+              "index": 1
+            }
+          },
+          {
+            "edge": "bottom",
+            "ref": {
+              "kind": "vertex",
+              "index": 1
             }
           }
         ]
@@ -1019,6 +1035,20 @@
               "kind": "vertex",
               "index": 24
             }
+          },
+          {
+            "edge": "right",
+            "ref": {
+              "kind": "vertex",
+              "index": 25
+            }
+          },
+          {
+            "edge": "top",
+            "ref": {
+              "kind": "vertex",
+              "index": 25
+            }
           }
         ]
       },
@@ -1048,8 +1078,23 @@
               "kind": "vertex",
               "index": 24
             }
+          },
+          {
+            "edge": "left",
+            "ref": {
+              "kind": "vertex",
+              "index": 25
+            }
+          },
+          {
+            "edge": "bottom",
+            "ref": {
+              "kind": "vertex",
+              "index": 25
+            }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "corner-ruin-left-19",
@@ -1121,8 +1166,23 @@
               "kind": "vertex",
               "index": 1
             }
+          },
+          {
+            "edge": "right",
+            "ref": {
+              "kind": "vertex",
+              "index": 9
+            }
+          },
+          {
+            "edge": "bottom",
+            "ref": {
+              "kind": "vertex",
+              "index": 9
+            }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "area-short-line-24",
@@ -1148,8 +1208,23 @@
               "kind": "vertex",
               "index": 1
             }
+          },
+          {
+            "edge": "left",
+            "ref": {
+              "kind": "vertex",
+              "index": 9
+            }
+          },
+          {
+            "edge": "top",
+            "ref": {
+              "kind": "vertex",
+              "index": 9
+            }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "catwalk-25",
@@ -1198,7 +1273,8 @@
               "index": 16
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "area-long-line-28",
@@ -1225,7 +1301,8 @@
               "index": 16
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "gantry-29",
@@ -1321,7 +1398,8 @@
               "index": 14
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "area-medium-36",
@@ -1348,7 +1426,8 @@
               "index": 14
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "generator-37",
@@ -1598,7 +1677,8 @@
               "index": 0
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "area-large-2",
@@ -1627,7 +1707,8 @@
               "index": 0
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "area-medium-3",
@@ -1654,7 +1735,8 @@
               "index": 15
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "area-medium-4",
@@ -1681,7 +1763,8 @@
               "index": 15
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "generator-5",
@@ -1869,8 +1952,8 @@
         "piece_type": "area",
         "template": "area-medium",
         "position": {
-          "x": 10.4299,
-          "y": 6.5589
+          "x": 10.5,
+          "y": 6.5
         },
         "rotation_degrees": 48.59,
         "keystones": [
@@ -1888,7 +1971,8 @@
               "index": 0
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "area-medium-20",
@@ -1914,8 +1998,23 @@
               "kind": "vertex",
               "index": 0
             }
+          },
+          {
+            "edge": "right",
+            "ref": {
+              "kind": "vertex",
+              "index": 1
+            }
+          },
+          {
+            "edge": "bottom",
+            "ref": {
+              "kind": "vertex",
+              "index": 1
+            }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "corner-short-21",
@@ -1972,7 +2071,7 @@
           "x": 17.1623,
           "y": 7.1421
         },
-        "rotation_degrees": 336,
+        "rotation_degrees": 156,
         "keystones": [
           {
             "edge": "left",
@@ -1987,6 +2086,20 @@
               "kind": "vertex",
               "index": 8
             }
+          },
+          {
+            "edge": "left",
+            "ref": {
+              "kind": "vertex",
+              "index": 9
+            }
+          },
+          {
+            "edge": "top",
+            "ref": {
+              "kind": "vertex",
+              "index": 9
+            }
           }
         ]
       },
@@ -1999,7 +2112,7 @@
           "x": 42.8377,
           "y": 36.8579
         },
-        "rotation_degrees": 156,
+        "rotation_degrees": 336,
         "keystones": [
           {
             "edge": "right",
@@ -2014,8 +2127,23 @@
               "kind": "vertex",
               "index": 8
             }
+          },
+          {
+            "edge": "right",
+            "ref": {
+              "kind": "vertex",
+              "index": 9
+            }
+          },
+          {
+            "edge": "bottom",
+            "ref": {
+              "kind": "vertex",
+              "index": 9
+            }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "catwalk-27",
@@ -2065,7 +2193,8 @@
               "index": 25
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "area-large-30",
@@ -2094,7 +2223,8 @@
               "index": 25
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "corner-ruin-left-31",
@@ -2169,7 +2299,8 @@
               "index": 1
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "area-long-line-36",
@@ -2196,7 +2327,8 @@
               "index": 1
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "gantry-37",
@@ -3246,7 +3378,8 @@
               "side": "min-y"
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "area-medium-14",
@@ -3273,7 +3406,8 @@
               "side": "max-y"
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "generator-15",
@@ -3401,7 +3535,8 @@
               "side": "max-x"
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "area-large-22",
@@ -3430,7 +3565,8 @@
               "side": "min-x"
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "corner-ruin-left-23",
@@ -3510,7 +3646,8 @@
               "index": 17
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "area-long-line-36",
@@ -3518,8 +3655,8 @@
         "piece_type": "area",
         "template": "area-long-line",
         "position": {
-          "x": 13.959,
-          "y": 22.7142
+          "x": 14,
+          "y": 22.75
         },
         "rotation_degrees": 233.13,
         "keystones": [
@@ -3544,7 +3681,8 @@
               "index": 17
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "gantry-37",
@@ -3650,7 +3788,8 @@
               "index": 25
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "area-large-44",
@@ -3686,7 +3825,8 @@
               "index": 25
             }
           }
-        ]
+        ],
+        "mirror": "vertical"
       },
       {
         "id": "corner-ruin-right-45",
@@ -3758,7 +3898,8 @@
               "side": "min-x"
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "area-medium-50",
@@ -3785,7 +3926,8 @@
               "side": "max-x"
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "corner-short-51",
@@ -3858,7 +4000,8 @@
               "side": "max-x"
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "area-short-line-56",
@@ -3885,7 +4028,8 @@
               "side": "min-x"
             }
           }
-        ]
+        ],
+        "mirror": "horizontal"
       },
       {
         "id": "catwalk-57",
